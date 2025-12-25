@@ -4,15 +4,17 @@ interface IProductCardProps {
   name: string;
   description: string;
   imageUrl: string;
+  onClick: () => void;
 }
 
 export function ProductCard({
   name,
   description,
   imageUrl,
+  onClick,
 }: IProductCardProps) {
   return (
-    <div className={css.productCard}>
+    <div className={css.productCard} onClick={onClick}>
       <div
         className={css.image}
         style={{ backgroundImage: `url("${imageUrl}")` }}

@@ -7,7 +7,7 @@ interface IProductSectionProps extends React.PropsWithChildren {
 
 export function ProductSection({ name, children }: IProductSectionProps) {
   return (
-    <SectionWrapper className={css.productSection}>
+    <SectionWrapper className={css.productSection} borderless>
       <div className={css.heading}>{name}</div>
       <div className={css.content}>{children}</div>
     </SectionWrapper>

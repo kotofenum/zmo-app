@@ -20,4 +20,8 @@
     flex-direction: row;
     gap: 24px;
   }
+
+  &.borderless {
+    border: none;
+  }
 }

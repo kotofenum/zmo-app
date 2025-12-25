@@ -2,6 +2,14 @@ import { ProductDescription } from "../components/product-description";
 import { ProductLegend } from "../components/product-legend";
 import { ProductTable } from "../components/product-table";
 
+import ph2_32 from "assets/products/ph2-32.png";
+import p1mo_150_p2mo from "assets/products/p1mo-150-p2mo.png";
+import p1mo_b_1000 from "assets/products/p1mo-b-1000.png";
+import p2mo_b_1000 from "assets/products/p2mo-b-1000.png";
+import p1mo_g_1800 from "assets/products/p1mo-g-1800.png";
+import p2mo_g_2500 from "assets/products/p2mo-g-2500.png";
+import rpmo1_1000 from "assets/products/rpmo1-1000.png";
+
 export interface CollapserItem {
   label: string;
   render: () => React.ReactNode;
@@ -20,7 +28,7 @@ export const products: ProductSectionData[] = [
         label: "Общая информация",
         render: () => (
           <ProductDescription
-            imageUrl=""
+            imageUrl={ph2_32}
             description={
               <>
                 <p>
@@ -466,7 +474,7 @@ export const products: ProductSectionData[] = [
         label: "Общая информация",
         render: () => (
           <ProductDescription
-            imageUrl=""
+            imageUrl={p1mo_150_p2mo}
             description={
               <>
                 <p>
@@ -558,7 +566,7 @@ export const products: ProductSectionData[] = [
         label: "Общая информация",
         render: () => (
           <ProductDescription
-            imageUrl=""
+            imageUrl={p1mo_b_1000}
             description={
               <>
                 <p>
@@ -704,7 +712,7 @@ export const products: ProductSectionData[] = [
         label: "Общая информация",
         render: () => (
           <ProductDescription
-            imageUrl=""
+            imageUrl={p2mo_b_1000}
             description={
               <>
                 <p>
@@ -858,7 +866,7 @@ export const products: ProductSectionData[] = [
         label: "Общая информация",
         render: () => (
           <ProductDescription
-            imageUrl=""
+            imageUrl={p1mo_g_1800}
             description={
               <>
                 <p>
@@ -1006,7 +1014,7 @@ export const products: ProductSectionData[] = [
         label: "Общая информация",
         render: () => (
           <ProductDescription
-            imageUrl=""
+            imageUrl={p2mo_g_2500}
             description={
               <>
                 <p>
@@ -1155,7 +1163,7 @@ export const products: ProductSectionData[] = [
         label: "Общая информация",
         render: () => (
           <ProductDescription
-            imageUrl=""
+            imageUrl={rpmo1_1000}
             description={
               <>
                 <p>

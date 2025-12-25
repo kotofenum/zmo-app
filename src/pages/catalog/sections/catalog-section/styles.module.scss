@@ -10,23 +10,32 @@
     line-height: 1.2;
   }
 
-  .listCard {
+  .content {
     display: flex;
-    flex-direction: column;
-    gap: 8px;
+    align-items: flex-start;
+    gap: 12px;
 
-    .title {
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      color: #666666;
-      text-transform: uppercase;
-    }
-
-    .list {
+    .listCard {
+      position: sticky;
+      top: 24px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 12px;
+
+      .title {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        color: #666666;
+        text-transform: uppercase;
+      }
+
+      .list {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 300px;
+      }
     }
   }
 }

@@ -1,13 +1,21 @@
 .productCard {
   display: flex;
   gap: 12px;
+  padding: 8px;
+  margin: -8px;
+  border-radius: 12px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #eef0f2;
+  }
 
   .image {
+    flex-shrink: 0;
     width: 84px;
     height: 84px;
     border: 1px solid #d8d4cf;
     border-radius: 10px;
-    background-color: chartreuse;
     background-position: center;
     background-size: contain;
     background-repeat: no-repeat;

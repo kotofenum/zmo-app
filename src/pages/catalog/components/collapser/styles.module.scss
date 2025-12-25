@@ -11,6 +11,7 @@
     font-weight: 700;
     background: #faf9f7;
     cursor: pointer;
+    user-select: none;
   }
 
   .label {
@@ -30,6 +31,10 @@
   }
 
   .content {
-    padding: 14px 16px;
+    overflow: auto;
+
+    .wrapper {
+      padding: 14px 16px;
+    }
   }
 }
