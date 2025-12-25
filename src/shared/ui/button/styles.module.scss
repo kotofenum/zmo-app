@@ -1,2 +1,35 @@
 .button {
+  display: inline-block;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  user-select: none;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.18s ease background-color, 0.18s ease border-color,
+    0.18s ease color;
+
+  &.primary {
+    border: 1px solid #4a4138;
+    color: #ffffff;
+    background-color: #4a4138;
+
+    &:hover {
+      background-color: #3a322b;
+      border-color: #3a322b;
+    }
+  }
+
+  &.secondary {
+    border: 1px solid #b8b3ad;
+    color: #1a1a1a;
+    background-color: #ffffff;
+
+    &:hover {
+      background-color: #eef0f2;
+    }
+  }
 }
