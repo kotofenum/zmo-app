@@ -1,0 +1,30 @@
+.productDescription {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  .image {
+    height: 200px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: azure;
+  }
+
+  .description {
+    p:first-of-type {
+      margin-top: 0;
+    }
+
+    p:last-of-type {
+      margin-bottom: 0;
+    }
+  }
+
+  .bulletPoints {
+    margin: 0;
+  }
+
+  .point {
+  }
+}

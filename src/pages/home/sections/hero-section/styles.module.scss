@@ -1,0 +1,35 @@
+.heroSection {
+  display: flex;
+
+  .info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+
+    .title {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .description {
+      font-size: 16px;
+    }
+
+    .cta {
+      display: flex;
+      gap: 12px;
+    }
+  }
+
+  .illustration {
+    flex-shrink: 0;
+    width: 400px;
+    height: 400px;
+    background-color: antiquewhite;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+}

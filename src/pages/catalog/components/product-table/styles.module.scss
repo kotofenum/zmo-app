@@ -1,0 +1,25 @@
+.productTable {
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+
+    th {
+      font-weight: 700;
+      background: #f6f6f6;
+
+      span {
+        font-size: 14px;
+        color: #666666;
+      }
+    }
+
+    th,
+    td {
+      padding: 10px 14px;
+      border: 1px solid #b8b3ad;
+      text-align: left;
+      vertical-align: top;
+    }
+  }
+}

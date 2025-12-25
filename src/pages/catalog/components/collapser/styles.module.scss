@@ -1,0 +1,35 @@
+.collapser {
+  border: 1px solid #d8d4cf;
+  border-radius: 14px;
+  overflow: hidden;
+
+  .summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    font-weight: 700;
+    background: #faf9f7;
+    cursor: pointer;
+  }
+
+  .label {
+  }
+
+  .toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    transform: rotate(90deg);
+
+    &.reversed {
+      transform: rotate(270deg);
+    }
+  }
+
+  .content {
+    padding: 14px 16px;
+  }
+}

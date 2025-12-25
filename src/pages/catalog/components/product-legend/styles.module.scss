@@ -1,0 +1,34 @@
+.productLegend {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  .name {
+    font-weight: 700;
+  }
+
+  .entries {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    .entry {
+      .label {
+      }
+
+      .value {
+        &.badge {
+          display: inline-block;
+          padding: 3px 6px;
+          border: 1px solid #cad6e2;
+          border-radius: 6px;
+          font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+            "Liberation Mono", monospace;
+          font-size: 13px;
+          color: #254861;
+          background: #f0f4f8;
+        }
+      }
+    }
+  }
+}

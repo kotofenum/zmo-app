@@ -1,0 +1,33 @@
+.productCard {
+  display: flex;
+  gap: 12px;
+
+  .image {
+    width: 84px;
+    height: 84px;
+    border: 1px solid #d8d4cf;
+    border-radius: 10px;
+    background-color: chartreuse;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+
+    .name {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .description {
+      font-size: 12px;
+      color: #666666;
+    }
+  }
+}

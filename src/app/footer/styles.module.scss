@@ -1,0 +1,82 @@
+.footer {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding: 48px 32px 28px;
+  color: #d9dde3;
+  background-color: #4a4138;
+
+  .top {
+    display: flex;
+    gap: 32px;
+
+    .column {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+
+      .heading {
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.2;
+        color: #fff;
+      }
+
+      .info {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        .address {
+        }
+
+        .contacts {
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+
+          .contact {
+            display: flex;
+            gap: 4px;
+            .label {
+            }
+
+            .value {
+              color: #a9c7ff;
+            }
+          }
+        }
+
+        .tax {
+          color: #9aa3ad;
+        }
+      }
+
+      .description {
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+      }
+    }
+  }
+  .bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+
+    .notice {
+      .year {
+      }
+    }
+    .legal {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+}

@@ -1,0 +1,17 @@
+.documentsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  .heading {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .documents {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}

@@ -1,0 +1,17 @@
+.aboutSection {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+}
