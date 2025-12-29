@@ -32,7 +32,15 @@ export function ContactsSection() {
         </Card>
         <Card className={css.card}>
           <div className={css.heading}>Карта</div>
-          <div className={css.map}></div>
+
+          <iframe
+            className={css.map}
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2263.4279291737785!2d65.25549731561712!3d55.43776998047027!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x43b7be66c60abff5%3A0xbd920cf7e6187410!2z0YPQuy4gMiDQp9Cw0YHQvtCy0LDRjywgNTAsINCa0YPRgNCz0LDQvSwg0JrRg9GA0LPQsNC90YHQutCw0Y8g0L7QsdC7LiwgNjQwMDA4!5e0!3m2!1sru!2sru!4v1467555442272"
+            // style="position:absolute;left:0;top:0;width:100%;height:100%;border:0"
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
         </Card>
       </div>
     </SectionWrapper>

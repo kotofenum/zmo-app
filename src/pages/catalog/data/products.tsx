@@ -2,12 +2,12 @@ import { ProductDescription } from "../components/product-description";
 import { ProductLegend } from "../components/product-legend";
 import { ProductTable } from "../components/product-table";
 
-import ph2_32 from "assets/products/ph2-32.png";
 import p1mo_150_p2mo from "assets/products/p1mo-150-p2mo.png";
 import p1mo_b_1000 from "assets/products/p1mo-b-1000.png";
-import p2mo_b_1000 from "assets/products/p2mo-b-1000.png";
 import p1mo_g_1800 from "assets/products/p1mo-g-1800.png";
+import p2mo_b_1000 from "assets/products/p2mo-b-1000.png";
 import p2mo_g_2500 from "assets/products/p2mo-g-2500.png";
+import ph2_32 from "assets/products/ph2-32.png";
 import rpmo1_1000 from "assets/products/rpmo1-1000.png";
 
 export interface CollapserItem {
@@ -19,6 +19,64 @@ export interface ProductSectionData {
   name: string;
   items: CollapserItem[];
 }
+
+export interface ProductCardData {
+  name: string;
+  description: string;
+  category: string;
+  imageUrl: string;
+}
+
+export const productCards: ProductCardData[] = [
+  {
+    name: "Неполноповоротные",
+    description: "PН-2, РН-4, РН-8, РН-16, РН-32",
+    category: "Неполноповоротные редукторы",
+    imageUrl: ph2_32,
+  },
+  {
+    name: "Неполноповоротные ручные",
+    description: "Р1МО-150, Р2МО-РН-8000, Р2МО-РН-16000",
+    category: "Неполноповоротные редукторы",
+    imageUrl: p1mo_150_p2mo,
+  },
+  {
+    name: "Многооборотные, серия В",
+    description: "Р1МО-В-1000",
+    category: "Приводы для трубопроводной арматуры",
+    imageUrl: p1mo_b_1000,
+  },
+  {
+    name: "Для трубопроводной арматуры",
+    description: "Р2МО-В-1000",
+    category: "Приводы для трубопроводной арматуры",
+    imageUrl: p2mo_b_1000,
+  },
+  {
+    name: "Для трубопроводной арматуры",
+    description: "Р1МО-Г-1800",
+    category: "Приводы для трубопроводной арматуры",
+    imageUrl: p1mo_g_1800,
+  },
+  {
+    name: "Для трубопроводной арматуры",
+    description: "Р2МО-Г-2500",
+    category: "Приводы для трубопроводной арматуры",
+    imageUrl: p2mo_g_2500,
+  },
+  {
+    name: "Планетарный",
+    description: "РПМО1-1000",
+    category: "Планетарный редуктор",
+    imageUrl: rpmo1_1000,
+  },
+];
+
+export const popularProducts = [
+  productCards[0],
+  productCards[2],
+  productCards[6],
+];
 
 export const products: ProductSectionData[] = [
   {
